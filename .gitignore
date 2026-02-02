@@ -1,0 +1,151 @@
+# ======================
+# Python и окружение
+# ======================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+env/
+ENV/
+.venv*/
+venv*/
+
+# ======================
+# Редакторы и ОС
+# ======================
+# Временные файлы редакторов (включая *.py~)
+*~
+.*.swp
+.*.swo
+*.swo
+*.swn
+*#
+.#*
+tags
+TAGS
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ======================
+# ML-специфичные артефакты
+# ======================
+# Веса и модели
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.pb
+*.onnx
+*.bin
+*.tflite
+*.lite
+*.joblib
+*.pkl
+*.pickle
+
+# Директории моделей и артефактов
+best_arch/
+models/
+model/
+weights/
+checkpoints/
+artifacts/
+
+# TensorBoard и логи экспериментов
+runs/
+logs/
+mlruns/
+wandb/
+tensorboard/
+
+# Датасеты и данные
+datasets/
+data/
+dataset/
+*.csv
+*.json
+*.parquet
+*.feather
+*.arrow
+*.npy
+*.npz
+*.mat
+
+# Сегментация (ваша папка)
+segment/
+
+# ======================
+# Прочие артефакты
+# ======================
+# Архивы и большие файлы
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.gz
+*.bz2
+*.xz
+
+# Логи
+*.log
+*.log.*
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Docker
+.dockerenv
+.dockerinit
+Dockerfile*
+docker-compose*.yml
+
+# Окружение
+.env
+.env.local
+.env.*.local
